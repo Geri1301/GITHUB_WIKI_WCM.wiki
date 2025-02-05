@@ -1,0 +1,1 @@
+1. [Начало](https://github.com/Geri1301/GITHUB_WIKI_WCM/wiki/%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BE)
